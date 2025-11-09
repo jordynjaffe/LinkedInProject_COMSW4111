@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+{% extends 'base.html' %}
+
+{% block title %}Register{% endblock %}
+
+{% block header %}
+  <h1>Register</h1>
+{% endblock %}
+
+{% block content %}
+  <div class="register-links">
+    <a href="{{ url_for('register_company') }}">Register as Company</a><br>
+    <a href="{{ url_for('register_personal_profile') }}">Register as Personal Profile</a>
+  </div>
+{% endblock %}
